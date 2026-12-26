@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://openvsx.eclipsecontent.org/ketiveeai/logo/logo-ketiveeai-1798258525239.png" alt="Ketivee Logo" width="80" height="80" />
+<img src="https://internalktv.ketivee.com/brand/ketivee-icon.svg" alt="Ketivee Logo" width="80" height="80" />
 
 # Ketivee
 
